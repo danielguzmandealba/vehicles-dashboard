@@ -2,7 +2,7 @@
 
 Aplicación web interactiva para explorar un conjunto de datos de anuncios de venta de vehículos usados en EE. UU. Está hecha con **Streamlit** y **Plotly**, y desplegada en **Render**.
 
-🔗 **Aplicación en línea:** https://TU-APP.onrender.com
+🔗 **Aplicación en línea:** https://vehicles-dashboard-exbs.onrender.com
 
 ## ¿Qué hace la aplicación?
 
